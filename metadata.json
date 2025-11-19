@@ -1,0 +1,5 @@
+{
+  "name": "Nano Banana",
+  "description": "An AI-powered image transformation tool that allows a user to upload their own photo and generate a new stylized version based on a text description using Gemini 2.5 Flash Image.",
+  "requestFramePermissions": []
+}
